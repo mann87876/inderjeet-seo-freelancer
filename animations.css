@@ -1,0 +1,2 @@
+
+@media(prefers-reduced-motion:no-preference){.hero-visual .analytics-card{animation:float-in .8s ease both}.float-chip{animation:float 5s ease-in-out infinite}.chip-b{animation-delay:1s}.service-card,.city-grid a,.btn{transition:transform .22s ease,box-shadow .22s ease,background .22s ease}@keyframes float-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}}

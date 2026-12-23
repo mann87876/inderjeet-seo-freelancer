@@ -1,0 +1,106 @@
+[
+  {
+    "city": "Ludhiana",
+    "region": "Punjab",
+    "industries": "manufacturing, retail, healthcare, education, hospitality and professional services",
+    "challenges": "local competition, service-area visibility and converting search demand into enquiries",
+    "url": "/seo-services-ludhiana/",
+    "physical_branch": false
+  },
+  {
+    "city": "Jalandhar",
+    "region": "Punjab",
+    "industries": "education, healthcare, retail, manufacturing and local service businesses",
+    "challenges": "building visibility across neighbourhood searches and competitive service categories",
+    "url": "/seo-services-jalandhar/",
+    "physical_branch": false
+  },
+  {
+    "city": "Chandigarh",
+    "region": "Chandigarh",
+    "industries": "professional services, healthcare, hospitality, education and retail",
+    "challenges": "standing out in a competitive, digitally active market while strengthening local relevance",
+    "url": "/seo-services-chandigarh/",
+    "physical_branch": false
+  },
+  {
+    "city": "Amritsar",
+    "region": "Punjab",
+    "industries": "hospitality, tourism, healthcare, retail, education and local services",
+    "challenges": "connecting local searchers and visitors with useful, trustworthy business information",
+    "url": "/seo-services-amritsar/",
+    "physical_branch": false
+  },
+  {
+    "city": "Delhi",
+    "region": "Delhi",
+    "industries": "professional services, healthcare, education, retail, hospitality and e-commerce",
+    "challenges": "competing across a large search market with focused keyword and landing-page strategy",
+    "url": "/seo-services-delhi/",
+    "physical_branch": false
+  },
+  {
+    "city": "Mumbai",
+    "region": "Maharashtra",
+    "industries": "finance, professional services, healthcare, retail, hospitality and e-commerce",
+    "challenges": "prioritising high-intent searches and clear differentiation in a crowded market",
+    "url": "/seo-services-mumbai/",
+    "physical_branch": false
+  },
+  {
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "industries": "technology, SaaS, healthcare, education, professional services and e-commerce",
+    "challenges": "aligning technical performance, content depth and local intent across a diverse market",
+    "url": "/seo-services-bengaluru/",
+    "physical_branch": false
+  },
+  {
+    "city": "Hyderabad",
+    "region": "Telangana",
+    "industries": "technology, healthcare, education, real estate, hospitality and retail",
+    "challenges": "building relevant organic visibility for specialised services and local discovery",
+    "url": "/seo-services-hyderabad/",
+    "physical_branch": false
+  },
+  {
+    "city": "Pune",
+    "region": "Maharashtra",
+    "industries": "IT, education, healthcare, manufacturing, automotive and professional services",
+    "challenges": "targeting specific customer needs across business districts and service categories",
+    "url": "/seo-services-pune/",
+    "physical_branch": false
+  },
+  {
+    "city": "Ahmedabad",
+    "region": "Gujarat",
+    "industries": "manufacturing, textiles, healthcare, education, retail and professional services",
+    "challenges": "improving discovery for product, service and location-led searches",
+    "url": "/seo-services-ahmedabad/",
+    "physical_branch": false
+  },
+  {
+    "city": "Jaipur",
+    "region": "Rajasthan",
+    "industries": "tourism, hospitality, jewellery, education, healthcare and retail",
+    "challenges": "connecting local and visitor search intent with helpful, location-aware pages",
+    "url": "/seo-services-jaipur/",
+    "physical_branch": false
+  },
+  {
+    "city": "Kolkata",
+    "region": "West Bengal",
+    "industries": "healthcare, education, retail, hospitality, manufacturing and professional services",
+    "challenges": "strengthening organic reach with useful content and technically sound pages",
+    "url": "/seo-services-kolkata/",
+    "physical_branch": false
+  },
+  {
+    "city": "Chennai",
+    "region": "Tamil Nadu",
+    "industries": "automotive, manufacturing, healthcare, education, IT and professional services",
+    "challenges": "building search visibility for specialised services and locally relevant queries",
+    "url": "/seo-services-chennai/",
+    "physical_branch": false
+  }
+]

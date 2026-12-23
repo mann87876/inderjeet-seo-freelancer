@@ -1,0 +1,23 @@
+[
+  {
+    "title": "A Practical SEO Audit: What to Check Before Making Changes",
+    "slug": "practical-seo-audit",
+    "description": "A practical guide to reviewing crawlability, indexation, page quality, internal links and website performance before prioritising SEO work.",
+    "category": "SEO Strategy",
+    "url": "/blog/practical-seo-audit/"
+  },
+  {
+    "title": "Local SEO Foundations for Service Businesses",
+    "slug": "local-seo-foundations",
+    "description": "Learn how accurate business information, a useful Google Business Profile and relevant location pages support local search visibility.",
+    "category": "Local SEO",
+    "url": "/blog/local-seo-foundations/"
+  },
+  {
+    "title": "How to Build Helpful SEO Content Around Search Intent",
+    "slug": "helpful-seo-content",
+    "description": "A framework for matching website content to customer questions and creating pages that are clear, useful and easy to navigate.",
+    "category": "Content SEO",
+    "url": "/blog/helpful-seo-content/"
+  }
+]

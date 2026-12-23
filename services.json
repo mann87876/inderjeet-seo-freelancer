@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Search Engine Optimization",
+    "slug": "seo",
+    "description": "A coordinated SEO programme that improves how search engines discover, understand and present your website.",
+    "scope": "technical health, search intent, content quality, internal links and authority signals",
+    "benefit": "More qualified organic visits and a stronger foundation for sustainable search visibility."
+  },
+  {
+    "name": "Local SEO Services",
+    "slug": "local-seo",
+    "description": "Improve your visibility when nearby customers search for the services you provide.",
+    "scope": "local landing pages, location relevance, business information consistency and review processes",
+    "benefit": "More relevant local discovery and clearer paths from search to enquiry."
+  },
+  {
+    "name": "Google Business Profile Optimization",
+    "slug": "google-business-profile",
+    "description": "Make your Google Business Profile accurate, useful and aligned with the way customers search locally.",
+    "scope": "profile completeness, categories, services, business details, photos and compliant updates",
+    "benefit": "A more informative local presence and a better customer experience before a visit or call."
+  },
+  {
+    "name": "Technical SEO",
+    "slug": "technical-seo",
+    "description": "Resolve technical barriers that can prevent search engines and visitors from accessing important pages.",
+    "scope": "crawlability, indexation, redirects, canonicalisation, structured data and Core Web Vitals",
+    "benefit": "A more accessible, understandable and efficient website."
+  },
+  {
+    "name": "On-Page SEO",
+    "slug": "on-page-seo",
+    "description": "Improve the relevance and clarity of individual pages for people and search engines.",
+    "scope": "titles, headings, content structure, internal links, image attributes and intent alignment",
+    "benefit": "Pages that communicate their purpose clearly and serve search intent more effectively."
+  },
+  {
+    "name": "Off-Page SEO",
+    "slug": "off-page-seo",
+    "description": "Strengthen your website\u2019s reputation through relevant, earned signals beyond your own pages.",
+    "scope": "link profile review, digital PR opportunities, citations and brand mentions",
+    "benefit": "A more natural authority-building approach focused on relevance and quality."
+  },
+  {
+    "name": "E-commerce SEO",
+    "slug": "ecommerce-seo",
+    "description": "Help product and category pages become easier to discover and navigate through organic search.",
+    "scope": "category architecture, product content, faceted navigation, structured data and indexation",
+    "benefit": "Better organic discoverability across commercially relevant product searches."
+  },
+  {
+    "name": "Website SEO Audit",
+    "slug": "seo-audit",
+    "description": "Understand what is helping or holding back your website with a prioritised technical and content review.",
+    "scope": "crawl analysis, indexation checks, page quality, internal links, performance and competitor gaps",
+    "benefit": "A practical action plan based on impact, effort and business priorities."
+  },
+  {
+    "name": "Keyword Research",
+    "slug": "keyword-research",
+    "description": "Map the language customers use to find products, services and answers in search.",
+    "scope": "search intent, topic clusters, local modifiers, competitor gaps and page mapping",
+    "benefit": "A clearer content roadmap that targets relevant demand rather than isolated phrases."
+  },
+  {
+    "name": "Link Building",
+    "slug": "link-building",
+    "description": "Develop a careful approach to earning relevant links that support discovery and credibility.",
+    "scope": "link gap analysis, prospect relevance, editorial value and backlink risk review",
+    "benefit": "A quality-led link acquisition plan without promises of rankings or bulk links."
+  },
+  {
+    "name": "Guest Posting",
+    "slug": "guest-posting",
+    "description": "Use relevant editorial contributions to share expertise and reach an appropriate audience.",
+    "scope": "publisher fit, original contribution, editorial standards and transparent link policies",
+    "benefit": "Useful brand exposure and relationships with relevant publications."
+  },
+  {
+    "name": "Content Optimization",
+    "slug": "content-optimization",
+    "description": "Improve existing content so it answers user questions clearly and remains useful.",
+    "scope": "content audits, intent alignment, topical coverage, structure, freshness and internal links",
+    "benefit": "More helpful pages with a clearer purpose and stronger information architecture."
+  },
+  {
+    "name": "AI SEO & Generative Engine Optimization",
+    "slug": "ai-seo",
+    "description": "Make your expertise easier for search and AI-driven discovery systems to interpret and reference.",
+    "scope": "clear entities, useful original content, structured information and technical accessibility",
+    "benefit": "A stronger content foundation for evolving discovery experiences; no guaranteed AI citations."
+  },
+  {
+    "name": "Answer Engine Optimization",
+    "slug": "aeo-geo",
+    "description": "Structure useful answers for people using answer-focused search experiences.",
+    "scope": "direct answers, question-led sections, credible sourcing, schema where appropriate and concise explanations",
+    "benefit": "Content that is easier to scan, understand and potentially surface in answer experiences."
+  }
+]
